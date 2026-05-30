@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-900 antialiased;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-image: linear-gradient(135deg, #17C3B2 0%, #7C3AED 50%, #FF6B6B 100%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+h4,
+.display-font {
+  font-family: 'Fraunces', serif;
+}
+
+::selection {
+  background: rgba(45, 157, 125, 0.2);
+  color: #081314;
+}
+
+.glass-panel {
+  @apply border border-white/20 bg-white/75 backdrop-blur-xl;
+}
+
+.section-shell {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-heading {
+  @apply max-w-3xl;
+}
+
+.section-kicker {
+  @apply mb-4 inline-flex items-center rounded-full border border-white/40 bg-white/30 px-4 py-1 text-xs font-semibold uppercase tracking-[0.24em] text-forest-700;
+}
+
+.gradient-text {
+  background-image: linear-gradient(90deg, #17C3B2, #7C3AED, #FF6B6B);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white;
+}
+
+.shadow-premium {
+  box-shadow: 0 20px 70px rgba(8, 19, 20, 0.12);
+}
